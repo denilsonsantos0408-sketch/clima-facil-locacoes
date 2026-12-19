@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#082b46">
+<title>Clima Fácil Locações</title>
+<style>
+:root{--navy:#082b46;--blue:#087fbd;--sky:#eaf6fc;--ink:#142b3a;--muted:#627887;--line:#dce8ef;--white:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f5f9fb}
+header{background:linear-gradient(130deg,#06243b,#0b527b);color:white;padding:22px 18px 34px}
+.wrap{max-width:980px;margin:auto}.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-size:21px;font-weight:800;letter-spacing:.4px}.brand span{display:block;font-size:11px;letter-spacing:3px;color:#aee4ff;margin-top:4px}
+.pill{border:1px solid #ffffff66;border-radius:30px;padding:8px 12px;font-size:12px}
+.hero{padding:36px 0 8px;max-width:650px}.hero h1{font-size:clamp(30px,6vw,48px);line-height:1.08;margin:0 0 12px}.hero p{color:#d5eaf5;font-size:16px;line-height:1.55;margin:0}
+main{padding:22px 16px 50px}.grid{display:grid;grid-template-columns:1.05fr .95fr;gap:20px;align-items:start}
+.card{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 8px 25px #0b38500b}
+h2{font-size:21px;margin:0 0 8px}.sub{color:var(--muted);font-size:14px;line-height:1.5;margin:0 0 18px}
+.product{background:linear-gradient(145deg,#eaf6fc,#f8fcff);border-radius:15px;padding:20px;margin:16px 0}
+.ac-icon{height:130px;border-radius:12px;background:linear-gradient(135deg,#d8edf8,#f4fbff);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.ac{width:75%;height:58px;border-radius:9px;background:white;border:1px solid #b9d4e2;box-shadow:0 8px 18px #153d5415;position:relative}
+.ac:after{content:"";position:absolute;left:12px;right:12px;bottom:10px;height:5px;border-radius:5px;background:#d5e8f1}
+.price{font-size:32px;font-weight:800;color:var(--blue);margin:8px 0}.price small{font-size:14px;color:var(--muted);font-weight:500}
+ul{padding-left:19px;color:#3e5969;line-height:1.8;font-size:14px}
+label{display:block;font-size:13px;font-weight:700;margin:14px 0 6px}
+input,select,textarea{width:100%;border:1px solid #cbdbe4;border-radius:10px;padding:12px;font-size:15px;background:white;color:var(--ink)}
+textarea{min-height:84px;resize:vertical}
+button,.button{display:inline-flex;justify-content:center;align-items:center;gap:8px;width:100%;border:0;border-radius:11px;padding:14px 16px;background:#087fbd;color:white;font-size:15px;font-weight:700;text-decoration:none;cursor:pointer;margin-top:17px}
+button:hover,.button:hover{background:#066a9f}.note{font-size:12px;color:var(--muted);line-height:1.5;margin-top:12px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}.step{background:#f3f8fb;border-radius:12px;padding:13px;font-size:13px;line-height:1.4}.step b{display:block;color:var(--blue);font-size:14px;margin-bottom:5px}
+footer{padding:22px 16px;background:#06243b;color:#d6e6ef;text-align:center;font-size:12px;line-height:1.7}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.hero{padding-top:28px}.steps{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <div class="top"><div class="brand">CLIMA FÁCIL<span>LOCAÇÕES</span></div><div class="pill">Atendimento pelo WhatsApp</div></div>
+ <div class="hero"><h1>Seu ar-condicionado, sem precisar comprar.</h1><p>Escolha a locação, envie sua solicitação e nossa equipe entrará em contato para confirmar disponibilidade, instalação e condições.</p></div>
+</div></header>
+<main><div class="wrap grid">
+ <section class="card">
+  <h2>Conheça nossa locação</h2><p class="sub">Uma forma prática de ter mais conforto em casa.</p>
+  <div class="product">
+   <div class="ac-icon"><div class="ac" aria-label="Ilustração de ar-condicionado"></div></div>
+   <b>Ar-condicionado</b>
+   <div class="price">R$ 350 <small>/ mês</small></div>
+   <ul><li>Instalação por conta da Clima Fácil, conforme avaliação e condições do imóvel.</li><li>Manutenção preventiva a cada 6 meses, conforme contrato.</li><li>Locação sujeita à confirmação de disponibilidade e análise do local.</li></ul>
+  </div>
+  <div class="steps"><div class="step"><b>1. Escolha</b>Preencha seus dados e peça a locação.</div><div class="step"><b>2. Confirmação</b>Nossa equipe conversa com você.</div><div class="step"><b>3. Contrato</b>Combinamos os detalhes e a instalação.</div></div>
+ </section>
+ <section class="card">
+  <h2>Solicitar locação</h2><p class="sub">Preencha o formulário. Seu pedido será enviado diretamente ao nosso WhatsApp.</p>
+  <form id="requestForm">
+   <label for="name">Seu nome *</label><input id="name" name="name" autocomplete="name" required placeholder="Nome completo">
+   <label for="phone">Seu telefone *</label><input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="(DDD) 9XXXX-XXXX">
+   <label for="city">Cidade e bairro *</label><input id="city" name="city" required placeholder="Ex.: Nova Crixás - Centro">
+   <label for="capacity">Capacidade desejada</label><select id="capacity" name="capacity"><option value="Ainda não sei">Ainda não sei</option><option>9.000 BTUs</option><option>12.000 BTUs</option><option>18.000 BTUs</option><option>Outra / preciso de orientação</option></select>
+   <label for="details">Conte um pouco sobre o local (opcional)</label><textarea id="details" name="details" placeholder="Ex.: tamanho do cômodo, tipo de imóvel ou melhor horário para contato"></textarea>
+   <button type="submit">Enviar solicitação pelo WhatsApp</button>
+   <p class="note">Ao enviar, o WhatsApp será aberto com sua solicitação preenchida. O pedido ainda depende da confirmação da Clima Fácil Locações; não representa contratação automática.</p>
+  </form>
+ </section>
+</div></main>
+<footer><b>CLIMA FÁCIL LOCAÇÕES</b><br>CNPJ: 67.151.367/0001-87<br>WhatsApp: (62) 9693-9524<br>Conforto para sua casa, com atendimento próximo.</footer>
+<!-- Antes de publicar, substitua SEU_NUMERO_COM_DDI_E_DDD pelo WhatsApp da empresa, somente números. Exemplo: 5562999999999 -->
+<script>
+const WHATSAPP = "SEU_NUMERO_COM_DDI_E_DDD";
+document.getElementById("requestForm").addEventListener("submit", function(e){
+ e.preventDefault();
+ const v=id=>document.getElementById(id).value.trim();
+ const msg = [
+  "Olá, Clima Fácil Locações! Quero solicitar uma locação de ar-condicionado.",
+  "",
+  "Nome: "+v("name"),
+  "Telefone: "+v("phone"),
+  "Cidade/bairro: "+v("city"),
+  "Capacidade desejada: "+v("capacity"),
+  "Detalhes: "+(v("details")||"Não informado"),
+  "",
+  "Vi o valor anunciado de R$ 350 por mês. Gostaria de confirmar disponibilidade e condições."
+ ].join("\n");
+ window.open("https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(msg),"_blank");
+});
+</script>
+</body></html>

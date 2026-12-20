@@ -23,9 +23,9 @@
       "bundler": "metro"
     },
     "extra": {
-      "eas": {
-        "projectId": "d9e42b57-78c7-4ee2-b2c4-e82405f4815d"
-      }
+  "eas": {
+    "projectId": "76eb8507-6954-43e3-a5e1-91b75e02bd6e"
+  }
     }
   }
 }

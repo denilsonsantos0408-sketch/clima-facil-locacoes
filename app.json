@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Clima Fácil Locações",
+    "slug": "clima-facil-locacoes-luxhgz-ox1t4az5czvbv3",
+    "owner": "clima-facil-locacoes",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.climafacil.locacoes",
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "76eb8507-6954-43e3-a5e1-91b75e02bd6e"
+      }
+    }
+  }
+}

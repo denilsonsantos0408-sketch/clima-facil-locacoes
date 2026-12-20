@@ -3,6 +3,7 @@
     "name": "Clima Fácil Locações",
     "slug": "clima-facil-locacoes-luxhgz-ox1t4az5czvbv3",
     "owner": "clima-facil-locacoes",
+    "extra": { "eas": { "projectId": "d9e42b57-78c7-4ee2-b2c4-e82405f4815d" } },
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
